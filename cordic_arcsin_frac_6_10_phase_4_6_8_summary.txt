@@ -1,0 +1,28 @@
+CORDIC arcsin fractional-bit sweep for selected phase fractional bits
+Input CSV                  : cordic_fraction_bits_evm_sweep.csv
+Selected phase frac bits   : [4 6 8]
+Selected arcsin frac bits  : [6 7 8 9 10]
+Output data CSV            : cordic_arcsin_frac_6_10_phase_4_6_8_evm.csv
+Output figure PDF          : figures/fig_cordic_arcsin_frac_sweep_phase_4_6_8.pdf
+Output figure PNG          : figures/fig_cordic_arcsin_frac_sweep_phase_4_6_8.png
+
+    phase_frac_bits    arcsin_frac_bits    cordic_stage_quantized_evm_percent
+    _______________    ________________    __________________________________
+
+           4                   6                         2.5491              
+           4                   7                         2.0153              
+           4                   8                          1.857              
+           4                   9                          1.816              
+           4                  10                         1.8055              
+           6                   6                         1.8589              
+           6                   7                         1.0089              
+           6                   8                        0.63646              
+           6                   9                        0.50437              
+           6                  10                        0.46491              
+           8                   6                         1.8069              
+           8                   7                        0.90956              
+           8                   8                        0.46303              
+           8                   9                        0.25242              
+           8                  10                        0.15955              
+
+

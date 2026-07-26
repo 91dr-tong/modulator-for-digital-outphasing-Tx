@@ -1,0 +1,34 @@
+WiFi fc/fs ratio sweep
+fs = 1.000000 GHz
+WiFi channel = 20 MHz
+Occupied BW approx = 16.562500 MHz
+LPF cutoff = 20.000000 MHz, order = 512
+Symbols = 64, FFT/CP = 3200/800
+
+Best 12 by OFDM EVM:
+  fs/fc=  9.4000  fc=  106.383 MHz  EVM=  5.848 %  alias h=29 dist=  21.266 MHz  BPF= 33.125 MHz
+  fs/fc=  9.3000  fc=  107.527 MHz  EVM=  5.884 %  alias h=27 dist=  10.761 MHz  BPF= 33.125 MHz
+  fs/fc=  9.4999  fc=  105.264 MHz  EVM=  5.951 %  alias h=37 dist=   0.024 MHz  BPF= 33.125 MHz
+  fs/fc=  9.6001  fc=  104.166 MHz  EVM=  6.009 %  alias h=49 dist=   0.027 MHz  BPF= 33.125 MHz
+  fs/fc=  9.2000  fc=  108.695 MHz  EVM=  6.033 %  alias h=47 dist=   0.017 MHz  BPF= 33.125 MHz
+  fs/fc= 10.4999  fc=   95.239 MHz  EVM=  6.095 %  alias h=41 dist=   0.034 MHz  BPF= 33.125 MHz
+  fs/fc= 14.0002  fc=   71.427 MHz  EVM=  6.132 %  alias h=15 dist=   0.017 MHz  BPF= 33.125 MHz
+  fs/fc=  9.7000  fc=  103.093 MHz  EVM=  6.136 %  alias h=59 dist=  20.623 MHz  BPF= 33.125 MHz
+  fs/fc= 10.3999  fc=   96.154 MHz  EVM=  6.147 %  alias h=51 dist=   0.032 MHz  BPF= 33.125 MHz
+  fs/fc=  9.1000  fc=  109.890 MHz  EVM=  6.168 %  alias h=17 dist=  21.978 MHz  BPF= 33.125 MHz
+  fs/fc= 13.6998  fc=   72.994 MHz  EVM=  6.196 %  alias h=13 dist=  21.912 MHz  BPF= 33.125 MHz
+  fs/fc= 10.5999  fc=   94.340 MHz  EVM=  6.210 %  alias h=33 dist=  18.891 MHz  BPF= 33.125 MHz
+
+Worst 12 by OFDM EVM:
+  fs/fc=  8.0000  fc=  125.000 MHz  EVM= 21.326 %  alias h= 9 dist=   0.002 MHz  BPF= 33.125 MHz
+  fs/fc=  8.1001  fc=  123.456 MHz  EVM= 19.589 %  alias h= 9 dist=  12.354 MHz  BPF= 33.125 MHz
+  fs/fc=  8.2001  fc=  121.950 MHz  EVM= 17.752 %  alias h= 7 dist=  24.399 MHz  BPF= 33.125 MHz
+  fs/fc=  8.3001  fc=  120.481 MHz  EVM= 14.820 %  alias h=59 dist=  12.111 MHz  BPF= 33.125 MHz
+  fs/fc=  8.4000  fc=  119.048 MHz  EVM= 12.583 %  alias h=41 dist=   0.017 MHz  BPF= 33.125 MHz
+  fs/fc= 11.9000  fc=   84.034 MHz  EVM= 11.402 %  alias h=11 dist=   8.405 MHz  BPF= 33.125 MHz
+  fs/fc= 11.9999  fc=   83.334 MHz  EVM= 11.335 %  alias h=13 dist=   0.012 MHz  BPF= 33.125 MHz
+  fs/fc= 12.1000  fc=   82.645 MHz  EVM= 11.193 %  alias h=11 dist=   8.264 MHz  BPF= 33.125 MHz
+  fs/fc= 12.2000  fc=   81.967 MHz  EVM= 11.062 %  alias h=11 dist=  16.395 MHz  BPF= 33.125 MHz
+  fs/fc= 11.8001  fc=   84.745 MHz  EVM= 10.863 %  alias h=11 dist=  16.944 MHz  BPF= 33.125 MHz
+  fs/fc= 11.7001  fc=   85.469 MHz  EVM= 10.585 %  alias h=13 dist=  25.628 MHz  BPF= 33.125 MHz
+  fs/fc=  8.5000  fc=  117.647 MHz  EVM= 10.581 %  alias h=35 dist=   0.010 MHz  BPF= 33.125 MHz
